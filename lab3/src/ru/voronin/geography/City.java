@@ -1,4 +1,4 @@
-package ru.surname.geography;
+package ru.voronin.geography;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -11,6 +11,7 @@ import java.util.List;
  */
 public class City {
 
+    /** Неизменяемая дорога: куда ведёт и сколько стоит. */
     public static final class Road {
         private final City destination;
         private final int cost;
@@ -50,6 +51,7 @@ public class City {
         this.name = name.trim();
     }
 
+    /** Создание города с заранее заданными дорогами. */
     public City(String name, Road... initialRoads) {
         this(name);
         for (Road road : initialRoads) {
@@ -77,6 +79,7 @@ public class City {
         return roads.size();
     }
 
+    /** Обёртка только для чтения: снаружи список дорог испортить нельзя. */
     public List<Road> getRoads() {
         return Collections.unmodifiableList(roads);
     }
@@ -107,6 +110,8 @@ public class City {
         return false;
     }
 
+    // сравнение по ссылке (==), а не по equals: иначе equals вызывал бы equals
+    // соседних городов и ушёл бы в бесконечную рекурсию на циклах A->B->A
     private Road findRoad(City to) {
         for (Road road : roads) {
             if (road.getDestination() == to) {
@@ -121,6 +126,7 @@ public class City {
         if (this == obj) {
             return true;
         }
+        // instanceof (а не getClass), чтобы City и TwoWayCity были сравнимы
         if (!(obj instanceof City)) {
             return false;
         }
@@ -139,6 +145,7 @@ public class City {
 
     @Override
     public int hashCode() {
+        // не зависит от порядка дорог; равные города дают равный хеш
         int sum = 0;
         for (Road road : roads) {
             sum += road.getCost();

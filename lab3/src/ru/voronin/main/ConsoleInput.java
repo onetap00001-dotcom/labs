@@ -1,4 +1,4 @@
-package ru.surname.main;
+package ru.voronin.main;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package ru.surname.main;
+package ru.voronin.main;
 
 import static java.lang.Integer.parseInt;
 import static java.lang.Math.pow;

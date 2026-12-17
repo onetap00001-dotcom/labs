@@ -1,4 +1,4 @@
-package ru.surname.main;
+package ru.voronin.main;
 
 /**
  * Задание 5.1 (блок 2.5): сумма набора чисел.

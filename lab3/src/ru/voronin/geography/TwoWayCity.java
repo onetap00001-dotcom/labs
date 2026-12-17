@@ -1,4 +1,4 @@
-package ru.surname.geography;
+package ru.voronin.geography;
 
 /**
  * Подвид города с двусторонними дорогами (нужен для сравнения в 6.5).
@@ -31,11 +31,11 @@ public class TwoWayCity extends City {
     }
 
     private void connect(City to, int cost) {
-        addOneWay(to, cost);
+        addOneWay(to, cost);            // туда
         try {
-            to.addOneWay(this, cost);
+            to.addOneWay(this, cost);   // обратно
         } catch (RuntimeException e) {
-            removeOneWay(to);
+            removeOneWay(to);           // откат, чтобы не осталась «половина» дороги
             throw e;
         }
     }

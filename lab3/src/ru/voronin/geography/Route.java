@@ -1,4 +1,4 @@
-package ru.surname.geography;
+package ru.voronin.geography;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
@@ -46,6 +46,7 @@ public class Route {
         if (from == to) {
             return new City[]{from};
         }
+        // IdentityHashMap: города сравниваются по ссылке (у City equals по дорогам)
         Map<City, City> previous = new IdentityHashMap<>();
         Deque<City> queue = new ArrayDeque<>();
         previous.put(from, null);

@@ -1,4 +1,4 @@
-package ru.surname.geometry;
+package ru.voronin.geometry;
 
 import java.util.Objects;
 
@@ -54,6 +54,7 @@ public class Point implements Cloneable {
     @Override
     public Point clone() {
         try {
+            // super.clone() создаёт новый объект и копирует поля (для double этого достаточно)
             return (Point) super.clone();
         } catch (CloneNotSupportedException e) {
             throw new AssertionError("Point реализует Cloneable, сюда попасть нельзя", e);
