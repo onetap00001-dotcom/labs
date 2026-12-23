@@ -85,6 +85,8 @@ public class Main {
 
     private void cat() {
         Cat cat = new Cat(ask("Имя кота: "));
+        cat.meow();
+        cat.meow(3);
         MeowCounter counter = new MeowCounter(cat);
         Funs.meowsCare(counter);
         System.out.println("кот мяукал " + counter.getCount() + " раз");
