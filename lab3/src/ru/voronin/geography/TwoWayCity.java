@@ -1,7 +1,7 @@
 package ru.voronin.geography;
 
 /**
- * Подвид города с двусторонними дорогами (нужен для сравнения в 6.5).
+ * Подвид города с двусторонними дорогами
  */
 public class TwoWayCity extends City {
 

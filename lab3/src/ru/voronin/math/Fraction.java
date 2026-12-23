@@ -17,12 +17,10 @@ public final class Fraction extends Number {
         if (denominator == 0) {
             throw new IllegalArgumentException("Знаменатель не может быть равен нулю");
         }
-        // знаменатель всегда положительный: знак переносим в числитель
         if (denominator < 0) {
             numerator = -numerator;
             denominator = -denominator;
         }
-        // сокращаем дробь: 2/8 хранится как 1/4
         long g = gcd(Math.abs(numerator), denominator);
         this.numerator = numerator / g;
         this.denominator = denominator / g;
@@ -45,7 +43,6 @@ public final class Fraction extends Number {
         return denominator;
     }
 
-    // Операции не меняют this, а возвращают НОВУЮ дробь
     public Fraction plus(Fraction other) {
         return new Fraction(
                 numerator * other.denominator + other.numerator * denominator,
@@ -56,7 +53,6 @@ public final class Fraction extends Number {
         return new Fraction(numerator * other.numerator, denominator * other.denominator);
     }
 
-    // Обязательные методы абстрактного класса Number
     @Override
     public int intValue() {
         return (int) (numerator / denominator);

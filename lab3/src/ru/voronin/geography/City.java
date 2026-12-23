@@ -84,7 +84,6 @@ public class City {
         return Collections.unmodifiableList(roads);
     }
 
-    // package-private + final: доступно TwoWayCity (тот же пакет), но не переопределяется
     final void addOneWay(City to, int cost) {
         if (to == null) {
             throw new IllegalArgumentException("Город назначения не может быть null");
