@@ -49,7 +49,7 @@ public class Main {
             } catch (IOException e) {
                 System.out.println("Не удалось прочитать файл: " + e.getMessage());
             } catch (NoSuchElementException e) {
-                return; // ввод закончился
+                return;
             }
         }
     }

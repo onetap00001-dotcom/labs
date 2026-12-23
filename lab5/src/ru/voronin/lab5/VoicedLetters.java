@@ -19,7 +19,7 @@ public class VoicedLetters {
         Map<Character, Integer> wordCount = new TreeMap<>(); // буква -> в скольких словах
         Matcher m = Pattern.compile("[а-яё]+(-[а-яё]+)*").matcher(text);
         while (m.find()) {
-            Set<Character> letters = new HashSet<>(); // в одном слове буква считается один раз
+            Set<Character> letters = new HashSet<>();
             for (char c : m.group().toCharArray()) {
                 if (VOICED.indexOf(c) >= 0) letters.add(c);
             }

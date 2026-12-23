@@ -18,7 +18,6 @@ public class PhoneBook {
         try (Stream<String> lines = Files.lines(path)) {
             return lines
                     .map(s -> s.replace("\uFEFF", "").split(":", -1))
-                    // без номера или с неверным форматом - пропускаем
                     .filter(p -> p.length == 2 && !p[0].isBlank() && p[1].trim().matches("\\d{1,9}"))
                     .collect(Collectors.groupingBy(
                             p -> Integer.parseInt(p[1].trim()),
