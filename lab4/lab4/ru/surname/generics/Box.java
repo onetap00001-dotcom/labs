@@ -1,8 +1,5 @@
 package ru.surname.generics;
 
-/**
- * Задание 1.1: обобщённая коробка. T - тип хранимого объекта.
- */
 public class Box<T> {
     private T item;
 

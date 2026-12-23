@@ -1,8 +1,5 @@
 package ru.voronin.math;
 
-/**
- * Задания 1.4 (неизменяемость, знак), 3.1 (final), 4.2 (extends Number).
- */
 public final class Fraction extends Number {
     private static final long serialVersionUID = 1L;
 

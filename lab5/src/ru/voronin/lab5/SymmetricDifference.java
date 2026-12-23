@@ -16,10 +16,10 @@ public class SymmetricDifference<T> {
 
     public List<T> build() {
         Set<T> result = new LinkedHashSet<>(first);
-        result.addAll(second);              // объединение
+        result.addAll(second);
         Set<T> common = new LinkedHashSet<>(first);
-        common.retainAll(second);           // пересечение
-        result.removeAll(common);           // объединение минус пересечение
+        common.retainAll(second);
+        result.removeAll(common);
         return new ArrayList<>(result);
     }
 

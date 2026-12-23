@@ -1,5 +1,3 @@
-// Задание 5.5 - Дробь
-// Все операции возвращают НОВУЮ дробь, исходные не трогаются
 public class Fraction {
     private int numerator;
     private int denominator;

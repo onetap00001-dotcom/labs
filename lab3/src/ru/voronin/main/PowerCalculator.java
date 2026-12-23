@@ -3,9 +3,6 @@ package ru.voronin.main;
 import static java.lang.Integer.parseInt;
 import static java.lang.Math.pow;
 
-/**
- * Задание 7.3: возведение в степень, статические методы по коротким именам.
- */
 public final class PowerCalculator {
 
     private PowerCalculator() {

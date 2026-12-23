@@ -1,4 +1,3 @@
-// Задание 1.3 - Имя (Фамилия, Имя, Отчество)
 public class Name {
     private String familiya;
     private String imya;

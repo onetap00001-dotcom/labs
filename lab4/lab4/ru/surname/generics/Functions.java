@@ -3,9 +3,6 @@ package ru.surname.generics;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Задания 3.1-3.4: обобщённые методы. Типы T и P выводятся компилятором автоматически.
- */
 public final class Functions {
 
     private Functions() {

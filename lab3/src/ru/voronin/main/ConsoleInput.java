@@ -2,9 +2,6 @@ package ru.voronin.main;
 
 import java.util.Scanner;
 
-/**
- * Ввод с клавиатуры с проверкой: пока значение некорректно, вопрос повторяется.
- */
 public final class ConsoleInput {
     private static final Scanner SCANNER = new Scanner(System.in);
 

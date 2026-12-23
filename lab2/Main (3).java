@@ -1,8 +1,6 @@
 import java.util.ArrayList;
 import java.util.List;
 
-// Лабораторная работа 2, вариант 5
-// Задания: 1(1,3), 2(1), 3(3), 4(8), 5(5)
 public class Main {
     public static void main(String[] args) {
 

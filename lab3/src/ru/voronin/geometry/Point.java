@@ -2,9 +2,6 @@ package ru.voronin.geometry;
 
 import java.util.Objects;
 
-/**
- * Задание 8.4: клонирование точки (с equals по координатам из 6.2).
- */
 public class Point implements Cloneable {
     private double x;
     private double y;
@@ -54,7 +51,6 @@ public class Point implements Cloneable {
     @Override
     public Point clone() {
         try {
-            // super.clone() создаёт новый объект и копирует поля (для double этого достаточно)
             return (Point) super.clone();
         } catch (CloneNotSupportedException e) {
             throw new AssertionError("Point реализует Cloneable, сюда попасть нельзя", e);

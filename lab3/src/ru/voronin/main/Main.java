@@ -11,9 +11,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-/**
- * Точка входа (задание 7.2). Единственный класс с main во всём проекте.
- */
 public class Main {
     private static final Map<String, City> CITIES = new LinkedHashMap<>();
 
@@ -46,7 +43,6 @@ public class Main {
         System.out.println("До свидания!");
     }
 
-    // ---------- 7.3: параметры командной строки ----------
     private static void handleCommandLine(String[] args) {
         if (args.length == 0) {
             return;
@@ -73,7 +69,6 @@ public class Main {
         printPower(x, y);
     }
 
-    // ---------- дроби ----------
     private static void fractionsDemo() {
         System.out.println("\n--- Дроби ---");
         System.out.println("(если знаменатель отрицательный, знак переносится в числитель)");
@@ -99,7 +94,6 @@ public class Main {
         }
     }
 
-    // ---------- сложение ----------
     private static void sumDemo() {
         System.out.println("\n--- Сложение (метод принимает Number...) ---");
         System.out.printf("2 + 3/5 + 2.3 = %.4f%n",
@@ -138,9 +132,7 @@ public class Main {
         return Long.parseLong(token);
     }
 
-    // ---------- города ----------
     private static void buildDemoMap() {
-        // Карта-пример. Замените на карту из вашей задачи 1.3.3.
         City a = addToMap(new City("A"));
         City b = addToMap(new City("B"));
         City c = addToMap(new City("C"));
@@ -236,7 +228,6 @@ public class Main {
         System.out.println(from.removeRoad(to) ? "Дорога удалена." : "Такой дороги нет.");
     }
 
-    // ---------- маршрут ----------
     private static void routeDemo() {
         System.out.println("\n--- Маршрут ---");
         if (CITIES.containsKey("F") && CITIES.containsKey("D")) {
@@ -257,7 +248,6 @@ public class Main {
         System.out.println("Маршрут: " + route);
     }
 
-    // ---------- equals для городов ----------
     private static void equalsDemo() {
         System.out.println("\n--- Сравнение городов ---");
         City t = new City("T");
@@ -280,7 +270,6 @@ public class Main {
         System.out.println(x.getName() + ".equals(" + y.getName() + ") = " + x.equals(y));
     }
 
-    // ---------- клонирование точки ----------
     private static void cloneDemo() {
         System.out.println("\n--- Клонирование точки ---");
         double x = ConsoleInput.readDouble("x: ");
@@ -291,7 +280,7 @@ public class Main {
         System.out.println("original == copy      : " + (original == copy));
         System.out.println("original.equals(copy) : " + original.equals(copy));
 
-        Point alias = original;       // просто вторая ссылка на тот же объект
+        Point alias = original;
         alias.setX(x + 100);
         System.out.println("Через alias изменили x -> original = " + original);
 

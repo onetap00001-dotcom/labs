@@ -11,9 +11,7 @@ public class Main {
         program.run();
     }
 
-    //ЗАДАНИЕ 1. МЕТОДЫ
 
-    // 1. Дробная часть
     public double fraction(double x) {
         return x - (long) x;
     }
@@ -24,7 +22,6 @@ public class Main {
         System.out.println("Дробная часть числа " + x + " равна " + fraction(x));
     }
 
-    // 2. Сумма знаков (двух последних цифр числа)
     public int sumLastNums(int x) {
         int last = x % 10;
         int prev = (x / 10) % 10;
@@ -37,7 +34,6 @@ public class Main {
         System.out.println("Сумма двух последних знаков числа " + x + " равна " + sumLastNums(x));
     }
 
-    // 6. Большая буква
     public boolean isUpperCase(char x) {
         return x >= 'A' && x <= 'Z';
     }
@@ -48,7 +44,6 @@ public class Main {
         System.out.println("Символ '" + x + "' является заглавной латинской буквой: " + isUpperCase(x));
     }
 
-    // 7. Диапазон
     public boolean isInRange(int a, int b, int num) {
         int min = Math.min(a, b);
         int max = Math.max(a, b);
@@ -65,7 +60,6 @@ public class Main {
         System.out.println("Число " + num + " входит в диапазон: " + isInRange(a, b, num));
     }
 
-    // 10. Многократный вызов
     public int lastNumSum(int a, int b) {
         return a % 10 + b % 10;
     }
@@ -94,9 +88,7 @@ public class Main {
         System.out.println("Итого " + result);
     }
 
-    //  ЗАДАНИЕ 2. УСЛОВИЯ
 
-    // 1. Модуль числа
     public int abs(int x) {
         if (x < 0) {
             return -x;
@@ -110,7 +102,6 @@ public class Main {
         System.out.println("Модуль числа " + x + " равен " + abs(x));
     }
 
-    // 4. Строка сравнения
     public String makeDecision(int x, int y) {
         if (x < y) {
             return x + " < " + y;
@@ -129,7 +120,6 @@ public class Main {
         System.out.println("Результат сравнения: " + makeDecision(x, y));
     }
 
-    // 5. Тройной максимум
     public int max3(int x, int y, int z) {
         int max = x;
         if (y > max) {
@@ -151,7 +141,6 @@ public class Main {
         System.out.println("Максимальное из трех чисел: " + max3(x, y, z));
     }
 
-    // 8. Возраст
     public String age(int x) {
         int lastTwoDigits = x % 100;
         int lastDigit = x % 10;
@@ -174,7 +163,6 @@ public class Main {
         System.out.println(age(x));
     }
 
-    // 9. День недели
     public String day(int x) {
         String result;
         switch (x) {
@@ -211,9 +199,7 @@ public class Main {
         System.out.println(day(x));
     }
 
-    // ЗАДАНИЕ 3. ЦИКЛЫ
 
-    // 2. Числа наоборот
     public String reverseListNums(int x) {
         StringBuilder sb = new StringBuilder();
         for (int i = x; i >= 0; i--) {
@@ -231,7 +217,6 @@ public class Main {
         System.out.println(reverseListNums(x));
     }
 
-    // 3. Четные числа (без if)
     public String chet(int x) {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i <= x; i += 2) {
@@ -247,7 +232,6 @@ public class Main {
         System.out.println(chet(x));
     }
 
-    // 7. Квадрат
     public void square(int x) {
         for (int i = 0; i < x; i++) {
             StringBuilder row = new StringBuilder();
@@ -264,7 +248,6 @@ public class Main {
         square(x);
     }
 
-    // 8. Левый треугольник
     public void leftTriangle(int x) {
         for (int i = 1; i <= x; i++) {
             StringBuilder row = new StringBuilder();
@@ -281,9 +264,8 @@ public class Main {
         leftTriangle(x);
     }
 
-    // 10. Угадайка
     public void guessGame() {
-        int target = random.nextInt(10); // число от 0 до 9
+        int target = random.nextInt(10);
         int attempts = 0;
         int guess;
 
@@ -305,9 +287,7 @@ public class Main {
         System.out.println("Вы отгадали число за " + attempts + " попытки");
     }
 
-    //ЗАДАНИЕ 4. МАССИВЫ 
 
-    // 3. Поиск максимального по модулю
     public int maxAbs(int[] arr) {
         int result = arr[0];
         for (int i = 1; i < arr.length; i++) {
@@ -323,7 +303,6 @@ public class Main {
         System.out.println("Элемент с наибольшим модулем: " + maxAbs(arr));
     }
 
-    // 4. Добавление числа в массив
     public int[] add(int[] arr, int x, int pos) {
         int[] result = new int[arr.length + 1];
 
@@ -350,7 +329,6 @@ public class Main {
         System.out.println("Результат: " + arrayToString(result));
     }
 
-    // 5. Добавление массива в массив
     public int[] add(int[] arr, int[] ins, int pos) {
         int[] result = new int[arr.length + ins.length];
 
@@ -380,7 +358,6 @@ public class Main {
         System.out.println("Результат: " + arrayToString(result));
     }
 
-    // 6. Реверс
     public void reverse(int[] arr) {
         int left = 0;
         int right = arr.length - 1;
@@ -400,7 +377,6 @@ public class Main {
         System.out.println("Массив после реверса: " + arrayToString(arr));
     }
 
-    // 9. Все вхождения
     public int[] findAll(int[] arr, int x) {
         int count = 0;
         for (int i = 0; i < arr.length; i++) {

@@ -49,7 +49,6 @@ public final class ConsoleInput {
         }
     }
 
-    /** Целые числа через пробел или запятую. */
     public static List<Integer> readIntList(String prompt, boolean allowEmpty) {
         while (true) {
             String line = readLine(prompt).trim();

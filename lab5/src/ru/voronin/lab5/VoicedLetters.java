@@ -16,7 +16,7 @@ public class VoicedLetters {
     }
 
     public Set<Character> find() {
-        Map<Character, Integer> wordCount = new TreeMap<>(); // буква -> в скольких словах
+        Map<Character, Integer> wordCount = new TreeMap<>();
         Matcher m = Pattern.compile("[а-яё]+(-[а-яё]+)*").matcher(text);
         while (m.find()) {
             Set<Character> letters = new HashSet<>();

@@ -53,7 +53,7 @@ public class Main {
         } catch (IllegalStateException e) {
             System.out.println("Положили в полную коробку -> ошибка: " + e.getMessage());
         }
-        int value = BoxOperations.takeValue(box); // приведение типа не нужно
+        int value = BoxOperations.takeValue(box);
         System.out.println("Достали из коробки: " + value);
         System.out.println(box + ", заполнена: " + box.isFull() + " (ссылка обнулена)");
         try {
@@ -181,8 +181,8 @@ public class Main {
         List<List<Integer>> parts = Functions.collect(numbers,
                 () -> {
                     List<List<Integer>> two = new ArrayList<>();
-                    two.add(new ArrayList<>()); // 0 - неотрицательные
-                    two.add(new ArrayList<>()); // 1 - отрицательные
+                    two.add(new ArrayList<>());
+                    two.add(new ArrayList<>());
                     return two;
                 },
                 (result, n) -> result.get(n >= 0 ? 0 : 1).add(n));

@@ -1,4 +1,3 @@
-// Задание 1.1 - Точка координат
 public class Point {
     private double x;
     private double y;

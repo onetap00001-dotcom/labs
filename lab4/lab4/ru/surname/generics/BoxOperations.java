@@ -2,9 +2,6 @@ package ru.surname.generics;
 
 import java.util.List;
 
-/**
- * Задание 1.1 (метод, принимающий коробку) и 2.2 (поиск максимума).
- */
 public final class BoxOperations {
 
     private BoxOperations() {

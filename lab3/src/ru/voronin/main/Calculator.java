@@ -1,8 +1,5 @@
 package ru.voronin.main;
 
-/**
- * Задание 5.1 (блок 2.5): сумма набора чисел.
- */
 public final class Calculator {
 
     private Calculator() {
@@ -14,7 +11,7 @@ public final class Calculator {
             if (n == null) {
                 throw new IllegalArgumentException("Среди слагаемых есть null");
             }
-            result += n.doubleValue(); // полиморфизм: у каждого Number своя реализация
+            result += n.doubleValue();
         }
         return result;
     }

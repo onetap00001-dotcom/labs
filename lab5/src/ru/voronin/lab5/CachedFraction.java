@@ -2,7 +2,7 @@ package ru.voronin.lab5;
 
 public class CachedFraction implements FractionOperations {
     private final Fraction fraction;
-    private Double cache; // null = ещё не вычисляли
+    private Double cache;
 
     public CachedFraction(int numerator, int denominator) {
         this.fraction = new Fraction(numerator, denominator);

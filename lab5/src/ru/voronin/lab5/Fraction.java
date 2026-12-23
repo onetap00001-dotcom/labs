@@ -32,7 +32,6 @@ public class Fraction implements FractionOperations {
         normalizeSign();
     }
 
-    // знаменатель не может быть отрицательным: знак переносим в числитель
     private void normalizeSign() {
         if (denominator < 0) {
             numerator = -numerator;
@@ -42,7 +41,6 @@ public class Fraction implements FractionOperations {
 
     private static void check(int n, int d) {
         if (d == 0) throw new IllegalArgumentException("Знаменатель не может быть 0");
-        // у MIN_VALUE нет положительной пары в int
         if (n == Integer.MIN_VALUE || d == Integer.MIN_VALUE)
             throw new IllegalArgumentException("Слишком маленькое число");
     }

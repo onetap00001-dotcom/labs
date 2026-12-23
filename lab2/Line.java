@@ -1,4 +1,3 @@
-// Задание 2.1 - Прямая (Линия)
 public class Line {
     private Point start;
     private Point end;

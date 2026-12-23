@@ -1,7 +1,6 @@
 import java.util.ArrayList;
 import java.util.List;
 
-// Задание 3.3 (Город) + Задание 4.8 (два способа создания)
 public class City {
     private String name;
     private List<City> roadsTo;
@@ -13,7 +12,6 @@ public class City {
         this.prices = new ArrayList<Integer>();
     }
 
-    // способ 2 (задание 4.8) - название + готовый список городов и цен
     public City(String name, List<City> roadsTo, List<Integer> prices) {
         this.name = name;
         this.roadsTo = roadsTo;

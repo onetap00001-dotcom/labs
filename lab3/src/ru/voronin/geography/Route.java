@@ -6,10 +6,6 @@ import java.util.IdentityHashMap;
 import java.util.LinkedList;
 import java.util.Map;
 
-/**
- * Задание 2.5. Конструктор и сеттеры работают за O(1),
- * сам путь ищется только по запросу в getPath().
- */
 public class Route {
     private City from;
     private City to;
@@ -41,12 +37,10 @@ public class Route {
         this.to = to;
     }
 
-    /** Поиск в ширину: путь через наименьшее число городов. Нет пути - пустой массив. */
     public City[] getPath() {
         if (from == to) {
             return new City[]{from};
         }
-        // IdentityHashMap: города сравниваются по ссылке (у City equals по дорогам)
         Map<City, City> previous = new IdentityHashMap<>();
         Deque<City> queue = new ArrayDeque<>();
         previous.put(from, null);
